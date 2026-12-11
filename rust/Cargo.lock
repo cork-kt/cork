@@ -130,7 +130,7 @@ version = "1.0.0-alpha1"
 dependencies = [
  "jni",
  "libc",
- "lzma-rust2 0.22.0",
+ "lzma-rust2 0.26.1",
  "sevenz-rust2",
  "zip",
 ]
@@ -401,6 +401,12 @@ name = "lzma-rust2"
 version = "0.22.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7277c9742229dc25243236d578b6471a798c554512c6f6a04365ec2e87c2a3bb"
+
+[[package]]
+name = "lzma-rust2"
+version = "0.26.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "77b1ef24c57b441d91c7f70c72848ba55b1cf17838843d0a4ea75a9115284221"
 dependencies = [
  "sha2",
 ]
